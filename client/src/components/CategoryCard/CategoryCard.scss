@@ -1,0 +1,52 @@
+.cardContainer {
+    height: 345px;
+    color: #fff;
+    border-radius: 5px;
+    margin: 0 10px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden; // Garante que nada saia das bordas arredondadas
+    
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease; // Efeito suave de zoom
+    }
+
+    // Efeito de zoom na imagem ao passar o mouse
+    &:hover img {
+        transform: scale(1.05);
+    }
+
+    // MENTOR FIX: Text-shadow forte para garantir leitura em qualquer fundo
+    .desc {
+        font-weight: 400; // Um pouco mais grosso que 300
+        font-size: 14px;
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.8); // Sombra preta atrás do texto
+    }
+
+    .title {
+        font-weight: 700;
+        font-size: 24px;
+        position: absolute;
+        top: 40px;
+        left: 15px;
+        text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.8); // Sombra preta atrás do texto
+    }
+
+    // Opcional: Um gradiente sutil na parte de cima para ajudar ainda mais
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100px;
+        background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 100%);
+        pointer-events: none;
+    }
+}

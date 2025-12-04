@@ -1,0 +1,35 @@
+.arrow {
+    width: 40px;
+    height: 40px;
+    background-color: white; // Fundo branco
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%); // Centraliza verticalmente
+    z-index: 99;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); // Sombra para destacar
+
+    img {
+        width: 14px;
+        height: 14px;
+        object-fit: contain;
+    }
+
+    &.prev {
+        left: -15px; // Posiciona à esquerda fora do card
+    }
+
+    &.next {
+        right: -15px; // Posiciona à direita fora do card
+    }
+
+    // Esconde as setas padrão do Slick se necessário ou ajusta elas
+    &.slick-disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+}

@@ -1,0 +1,14 @@
+.app {
+  // MENTOR FIX: Fundo cinza claro para destacar os cards brancos
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  
+  // Garante que a fonte seja agradável
+  font-family: 'Roboto', sans-serif;
+
+  // Ajuste global para links não terem sublinhado feio
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+}

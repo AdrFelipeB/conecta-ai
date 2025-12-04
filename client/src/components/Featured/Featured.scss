@@ -1,0 +1,177 @@
+.featured {
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  background-color: #013914;
+  color: white;
+  position: relative;
+  overflow: hidden;
+
+  .container {
+    width: 1400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      max-width: 600px;
+
+      h1 {
+        font-size: 50px;
+        font-weight: 700;
+        line-height: 1.2;
+
+        span {
+          font-style: italic;
+          font-weight: 400;
+          color: #1dbf73;
+        }
+      }
+
+      .search {
+        background-color: white;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        overflow: hidden;
+        box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+
+        .searchInput {
+          flex: 1;
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          padding-left: 15px;
+
+          img {
+            width: 20px;
+            height: 20px;
+            opacity: 0.5;
+          }
+
+          input {
+            width: 100%;
+            height: 50px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+            color: #333;
+
+            &::placeholder {
+              color: #999;
+            }
+          }
+        }
+
+        button {
+          width: 140px;
+          height: 50px;
+          background-color: #1dbf73;
+          color: white;
+          border: none;
+          font-weight: 600;
+          font-size: 16px;
+          cursor: pointer;
+          transition: 0.2s all ease;
+
+          &:hover {
+            background-color: #169e5e;
+          }
+        }
+      }
+
+      .popular {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+
+        span {
+          font-size: 14px;
+          font-weight: 600;
+        }
+
+        button {
+          background: transparent;
+          border: 1px solid white;
+          color: white;
+          padding: 6px 15px;
+          border-radius: 20px;
+          font-size: 13px;
+          cursor: pointer;
+          transition: 0.3s;
+
+          &:hover {
+            background-color: white;
+            color: #013914;
+          }
+        }
+      }
+    }
+
+    .right {
+      height: 100%;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      position: relative;
+
+      img {
+        height: 85%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 20px;
+        box-shadow: 20px 20px 0px rgba(29, 191, 115, 0.2);
+        border: 2px solid rgba(255, 255, 255, 0.1);
+      }
+    }
+  }
+
+  @media (max-width: 900px) {
+    height: auto;
+    padding: 40px 20px;
+
+    .container {
+      flex-direction: column;
+
+      .left {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+
+        h1 {
+          font-size: 32px;
+        }
+
+        .search {
+          width: 100%;
+          flex-direction: column;
+          height: auto;
+
+          .searchInput {
+            width: 100%;
+          }
+
+          button {
+            width: 100%;
+          }
+        }
+
+        .popular {
+          justify-content: center;
+          display: none;
+        }
+      }
+
+      .right {
+        display: none;
+      }
+    }
+  }
+}
